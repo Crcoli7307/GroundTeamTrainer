@@ -1,0 +1,36 @@
+[
+  {
+    "name": "FEMA Independent Study (ICS)",
+    "tasks": [
+      {
+        "id": "IS-100.c",
+        "title": "Introduction to Incident Command System",
+        "description": "Complete FEMA IS-100.c online course and final exam.",
+        "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c"
+      },
+      {
+        "id": "IS-700.b",
+        "title": "National Incident Management System (NIMS)",
+        "description": "Complete FEMA IS-700.b course covering NIMS overview.",
+        "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-700.b"
+      }
+    ]
+  },
+  {
+    "name": "CAP Ground Team Skills",
+    "tasks": [
+      {
+        "id": "GTM-Task-L-0001",
+        "title": "Uniform & Equipment Prep",
+        "description": "Assemble GT gear to current SQTR requirements and label items.",
+        "url": "https://www.gocivilairpatrol.com/"
+      },
+      {
+        "id": "GTM-Task-L-0002",
+        "title": "Safety & ORM Review",
+        "description": "Review CAP ORM principles prior to field activity.",
+        "url": "https://www.gocivilairpatrol.com/members/cap-national-hq/safety"
+      }
+    ]
+  }
+]
